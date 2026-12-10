@@ -70,3 +70,13 @@ These actions reduce risk and maximize return on investment for future store ope
 <img width="1425" height="698" alt="image" src="https://github.com/user-attachments/assets/58293b30-c160-40ab-9dc3-9a1188ef8b53" />
 
 
+
+
+## Interactive Streamlit App
+
+A Streamlit companion app (`app.py`) rebuilds the dashboard as an interactive web app over the same CSVs: filter by product category, store location, and date range, with KPIs (orders, revenue, profit, units), monthly seasonality, category and location breakdowns, and a store performance table.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
