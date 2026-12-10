@@ -72,6 +72,17 @@ These actions reduce risk and maximize return on investment for future store ope
 
 
 
+## Key findings (computed from the repo CSVs)
+
+- **829,262 orders** (Jan 2022 – Sep 2023), 1,090,565 units, **$14.44M revenue** and **$4.01M profit** (27.8% margin) across 50 stores
+- **Toys lead revenue** ($5.09M, 221K orders), but **Electronics earn nearly the same profit on far fewer orders** ($1.00M profit from 99K orders vs Toys' $1.08M from 221K) — margin, not volume, is the expansion lever
+- **Airport stores are the most productive per location:** $429,908 revenue per store vs ~$273K–283K for Downtown/Commercial/Residential
+- **Colorbuds is the profit engine** ($834,944 profit — more than double the next product), while Lego Bricks lead revenue ($2.39M)
+- **Seasonality:** December runs 1.28× the average month; the strongest month was March 2023 ($883,516)
+- Top store: Maven Toys Ciudad de Mexico 2 ($554,553 revenue)
+
+**Expansion read:** prioritize Electronics assortment and airport-format locations; protect Colorbuds stock ahead of December peaks.
+
 ## Interactive Streamlit App
 
 A Streamlit companion app (`app.py`) rebuilds the dashboard as an interactive web app over the same CSVs: filter by product category, store location, and date range, with KPIs (orders, revenue, profit, units), monthly seasonality, category and location breakdowns, and a store performance table.
